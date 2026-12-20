@@ -30,9 +30,18 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+data = {'banana': 'yellow', 'apple': 'red', 'cherry': 'dark red', 'grape': 'purple'}
+
+sorted_by_keys = dict(sorted(data.items()))
+sorted_by_values = dict(sorted(data.items(), key=lambda item: item[1]))
+
+print("Original dictionary:", data)
+print("Sorted by keys:", sorted_by_keys)
+print("Sorted by values:", sorted_by_values)
 
 ## Sample Output
-
+Original dictionary: {'banana': 'yellow', 'apple': 'red', 'cherry': 'dark red', 'grape': 'purple'}
+Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'dark red', 'grape': 'purple'}
+Sorted by values: {'cherry': 'dark red', 'grape': 'purple', 'apple': 'red', 'banana': 'yellow'}
 ## Result
-
+The program defined a dictionary and sorted it in two ways. Sorting with sorted(data.items()) orders the pairs alphabetically by key, and sorting with key=lambda item: item[1] orders them alphabetically by value. In both cases dict() converts the sorted list of pairs back into a dictionary. Thus, the program was executed successfully and the output was verified.
